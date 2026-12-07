@@ -64,6 +64,6 @@ Através do projeto, estou aprimorando minhas habilidades em **Desenvolvimento W
 
 ## 📫 Contato
 
-📧 **E-mail:** [elissonbr3@gmail.com](mailto:elissonbr3@gmail.com)
+📧 **E-mail:** [elissonsilvasantos150@gmail.com](mailto:elissonsilvasantos150@gmail.com)
 
 💼 **LinkedIn:** [linkedin.com/in/elissonsilvasantos](https://www.linkedin.com/in/elissonsilvasantos)
