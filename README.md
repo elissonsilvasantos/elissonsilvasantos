@@ -2,7 +2,7 @@
 
 ### Sobre mim
 
-Desenvolvedor de sistemas.
+Desenvolvedor de sistemas com experiência no atendimento de usuários, e conhecimento em programação, bancos de dados e engenharia de software.
 
 ### Projeto
 
